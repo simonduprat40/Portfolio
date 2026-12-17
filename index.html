@@ -450,7 +450,7 @@ if(V3&&AOQ){const im=new Image();im.onload=()=>{const c=document.createElement('
 const BASE=[[.12,.5,-.1],[.36,-.2,-.06],[-.2,.42,.1],[.14,-.6,.03],[.16,-.5,0],[.2,-.42,0],[.3,.42,-.62],[.06,.32,-.1],[.04,.4,-.1],[.2,.2,0],[.1,.5,-.06],[.14,-.42,.04],[.02,.32,-.07]],SZ=[.92,.9,.95,.86,.86,.82,.92,.98,.93,.84,.86,.78,.84];
 let W,H,vh,upp,dpr,fr=0,ft=0,low=0;const vw=()=>vh*W/H;
 const size=()=>{W=innerWidth;H=innerHeight;dpr=low?1:Math.min(devicePixelRatio||1,W<700?1.75:2);R3.setPixelRatio(dpr);R3.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();vh=2*Math.tan(14*Math.PI/180)*16;upp=vh/H;
- stepPx=Math.max(W/4.6,H*(W<700?.27:.335)*.94);R3.getDrawingBufferSize(G.uRes.value);G.uPx.value=dpr;const h=Math.round(320*H/W);if(Math.abs(mk.height-h)>1){mk.height=h;mx.fillRect(0,0,320,h);tex.dispose();P.lx=null}};
+ stepPx=Math.max(W/3.35,H*(W<700?.27:.335)*1.3);R3.getDrawingBufferSize(G.uRes.value);G.uPx.value=dpr;const h=Math.round(320*H/W);if(Math.abs(mk.height-h)>1){mk.height=h;mx.fillRect(0,0,320,h);tex.dispose();P.lx=null}};
 size();addEventListener('resize',size);
 let sx=0,sy=0,last=0;const pr=V(0,0,0),wh=new T.Color(1,1,1),tc=new T.Color();
 function draw(t){
